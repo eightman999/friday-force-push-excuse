@@ -1,6 +1,6 @@
 import os
 
-LINE = "I force-pushed to main on Friday because the branch deserved a weekend too."
+LINE = "I force-pushed main at 4:58pm Friday: the old history and I had irreconcilable differences, and I chose the version where the tests were still green."
 
 output_dir = os.environ.get("OUTPUT_DIR", "/output")
 os.makedirs(output_dir, exist_ok=True)
